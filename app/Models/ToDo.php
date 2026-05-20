@@ -7,5 +7,5 @@ use Illuminate\Database\Eloquent\Model;
 
 class ToDo extends Model
 {
-    protected $fillable = ["title","content","date", "completed"];
+    protected $fillable = ["content", "completed"];
 }

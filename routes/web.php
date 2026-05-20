@@ -11,6 +11,9 @@ Route::get('/', function () {
 Route::get('/todos', [ToDoController::class, 'index']);
 Route::post('/todos', [ToDoController::class, 'store']);
 Route::get('/todos/create', [ToDoController::class, 'create']);
+Route::get('/todos/{todo}/edit', [ToDoController::class, 'edit']);
+Route::patch('/todos/{todo}', [ToDoController::class, 'update']);
+Route::put('/todos/{todo}', [ToDoController::class, 'update']);
 Route::get('/todos/{todo}', [ToDoController::class, 'show']);
 
 Route::get('/diaries', [DiaryController::class, 'index']);
